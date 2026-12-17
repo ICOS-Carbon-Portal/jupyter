@@ -28,7 +28,7 @@ RUN uv pip install --quiet --system \
 
 # Install ICOS libraries.
 RUN uv pip install --quiet \
-    icoscp_core==0.3.13 \
+    icoscp_core==0.3.14 \
     icoscp==0.2.3 \
     icoscp_stilt==0.1.4 \
     fluxie \
