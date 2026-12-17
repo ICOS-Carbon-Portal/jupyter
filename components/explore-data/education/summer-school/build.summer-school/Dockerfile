@@ -9,4 +9,4 @@ RUN chmod +x /usr/local/bin/summer_school.sh
 RUN apt-get install --reinstall -y ca-certificates
 RUN update-ca-certificates
 ENTRYPOINT ["tini", "-g", "--"]
-CMD ["summer_school.sh", "--collaborative"]
+CMD ["summer_school.sh"]
